@@ -52,7 +52,7 @@ Suocard 提供 Visa/Mastercard 虚拟卡选择，支持通过 USDT 充值账户�
 
 **专属邀请注册链接：**
 
-https://suocard.com/?ref=807470603105678967
+https://suocard.com/register?source=partner&ref=899xcvb361bf3er
 
 ## 三、Facebook、TikTok、Google Ads 广告如何绑定虚拟信用卡？
 
@@ -177,5 +177,5 @@ Suocard 提供 **3 USDT 开卡、0 月费、2% 充值手续费、USDT TRC20 充�
 
 **立即注册，了解虚拟信用卡服务：**
 
-https://suocard.com/?ref=807470603105678967
+https://suocard.com/register?source=partner&ref=899xcvb361bf3er
 
